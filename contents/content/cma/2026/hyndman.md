@@ -24,12 +24,6 @@ night, and drove home the next morning. Then off to the City of Rocks!
 
 5000 feet up and down, 13 miles round trip.
 
-{% image /cmaimages/2026/19_IMG_0783.jpg %}
-*Sam on the approach*
-
-{% image /cmaimages/2026/18_IMG_0784.jpg %}
-*Looking up further on the approach*
-
 {% image /cmaimages/2026/17_IMG_0786.jpg %}
 *Gorgeous fall colors*
 
