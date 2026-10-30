@@ -2507,6 +2507,23 @@
     ]
   },
   {
+    "region": "New York",
+    "locations": [
+      {
+        "name": "Dry Brook Ridge",
+        "location": [
+          42.11287, -74.60429
+        ]
+      },
+      {
+        "name": "The Trapps",
+        "location": [
+          41.74309, -74.18050
+        ]
+      }
+     ]
+  },
+  {
     "region": "Idaho",
     "locations": [
       {
