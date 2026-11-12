@@ -2540,9 +2540,21 @@
         ]
       },
       {
+        "name": "Howe Peak",
+        "location": [
+          43.71307, -113.09967
+        ]
+      },
+      {
         "name": "Middle Canyon",
         "location": [
           43.87389, -112.96666
+        ]
+      },
+      {
+        "name": "Paramount",
+        "location": [
+          43.63825, -111.65444
         ]
       },
       {
@@ -2674,6 +2686,12 @@
         "name": "Table Mountain",
         "location": [
           43.74676, -110.85185
+	]
+      },
+      {
+        "name": "Grand Wall",
+        "location": [
+          43.75359, -110.91056
 	]
       },
       {
