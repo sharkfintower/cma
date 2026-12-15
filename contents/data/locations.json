@@ -2558,6 +2558,12 @@
         ]
       },
       {
+        "name": "Kelly Canyon Ski Area",
+        "location": [
+          43.64626, -111.62974
+        ]
+      },
+      {
         "name": "Kinport Peak",
         "location": [
           42.80688, -112.48805
@@ -2692,6 +2698,12 @@
         "name": "Grand Wall",
         "location": [
           43.75359, -110.91056
+	]
+      },
+      {
+        "name": "Teton Pass",
+        "location": [
+          43.49737, -110.95539
 	]
       },
       {
