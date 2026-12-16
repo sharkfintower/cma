@@ -18,3 +18,8 @@ This time we went down once to the west, then up to and down Olympus, then down 
 and back to the car. Probably good to call it early as a wind storm was arriving in
 town.
 
+{% image /cmaimages/2026/1_IMG_1663.jpg %}
+*Sam lamenting the slight crust on the snow!*
+
+{% image /cmaimages/2026/0_IMG_1665.jpg %}
+*A view out to Jackson...*

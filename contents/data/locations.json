@@ -2682,6 +2682,27 @@
         "location": [
           44.10605, -113.77773
         ]
+      },
+      {
+        "name": "Shaw Mountain",
+        "location": [
+          43.60529,
+          -116.06125
+        ]
+      },
+      {
+        "name": "Cervidae Peak",
+        "location": [
+          43.613952,
+          -115.973982
+        ]
+      },
+      {
+        "name": "Black Cliffs",
+        "location": [
+          43.53516,
+          -116.08664
+        ]
       }
     ]
   },
