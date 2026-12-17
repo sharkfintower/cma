@@ -60,5 +60,12 @@ significant data!</p>
 
 <canvas id="elevationChart" width="800" height="400"></canvas>
 
+<h3>Technical pitches by year</h3>
+
+<p>This counts the pitches listed in each report's route metadata.
+Across all years, the reports list {{ pitch_count_total }} technical pitches.</p>
+
+<canvas id="pitchChart" width="800" height="400"></canvas>
+
 
 

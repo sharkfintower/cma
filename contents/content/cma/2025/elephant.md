@@ -9,6 +9,8 @@ category:
 location:
   - Elephant's Perch
 elevation: 1000
+routes:
+  - Mountaineers Route|YDS|5.8,5.8,5.8,5.9,5.7,5.9,5.0
 ---
 
 **Note**: *After publishing this, Steve checked his rope and noticed that

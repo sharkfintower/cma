@@ -8,6 +8,10 @@ guests:
   - Robert
 location:
   - Hyalite Amphitheater
+routes:
+  - Switchback Falls|WI|3
+  - Snoochie|WI|4
+  - Thin Chance|WI|4-
 ---
 
 Robert and I made the very short hike to some ice climbs in the

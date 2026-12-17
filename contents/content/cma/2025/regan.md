@@ -9,6 +9,8 @@ category:
 location:
   - Mount Regan
 elevation: 1200
+routes:
+  - Southeast Ridge|YDS|5.0
 ---
 
 *[MountainProject link to the route](https://www.mountainproject.com/route/120143962/southeast-ridge)*

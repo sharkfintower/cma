@@ -15,6 +15,10 @@ elevation:
   - 500
   - 1000
   - 1700
+routes:
+  - Dirty Flirty|UIAA|3+,5+,6-/6
+  - Wintergarten|UIAA|7-
+  - Sonntag Spatziergang|UIAA|5,5,4+,2,4+,5-,4+
 ---
 
 ## Day One: Climbing above Bozen

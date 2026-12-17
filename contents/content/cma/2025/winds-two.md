@@ -11,6 +11,9 @@ location:
   - Wolf's Head
   - Pingora Peak
 elevation: 2000
+routes:
+  - Wolf's Head East Ridge|YDS|5.0,5.0,5.0,5.4,5.4,5.6,5.6,5.6,5.7,5.4,5.0
+  - Pingora SW Buttress (K-Cracks)|YDS|5.6,5.7,5.8,5.6
 ---
 
 ## Approach Day

@@ -11,6 +11,10 @@ location:
   - Overhanging Tower
   - Shark's Nose
 elevation: 1400
+routes:
+  - Tower Ridge Route|YDS|5.5,5.4,5.4,5.7,5.5
+  - Shark's Nose NW Buttress|YDS|5.4,5.3,5.5,5.5,5.6,5.7
+  - Overhanging Tower|YDS|5.0,5.0
 ---
 
 ## Part the First - bad weather...

@@ -10,6 +10,8 @@ location:
   - Warbonnet Peak
   - Alpine Lake
 elevation: 1700
+routes:
+  - SE Face|YDS|5.4,5.0,5.7,5.7,5.7
 ---
 
 *[MountainProject link to the route](https://www.mountainproject.com/route/110776977/se-face)*

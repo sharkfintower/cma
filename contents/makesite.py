@@ -440,30 +440,41 @@ def gather_elevation_data(cma_posts, **params):
   return out
 
 def get_pitches(route):
-  data = route.split("|")
-  if len(data) > 2:
-    return len(data[2].split(","))
+  data = route.split("|", 2)
+  if len(data) == 3:
+    ratings = data[2].strip()
+    if ratings:
+      return len([rating for rating in ratings.split(",") if rating.strip()])
+    return 0
   print("badly formed data string " + route)
   return 0
 
 def gather_pitch_count(cma_posts, **params):
-  # Return total number of pitches
-  pitches = 0
+  # Count the rated or placeholder pitch entries for each report year.
+  pitches = {}
   for post in cma_posts:
     routes = post.get('routes')
     # Name|Rating system|pitches separated by commas
     if routes != None:
+      year = datetime.datetime.strptime(post.get('date'), '%Y-%m-%d').year
+      if pitches.get(year) == None:
+        pitches[year] = 0
       routes = asArray(routes)
       for route in routes:
-        pitches += get_pitches(route)
+        pitches[year] += get_pitches(route)
 
-  print("Pitches = " + str(pitches))
+  print("Pitch counts = " + str(pitches))
 
   out = "<script>\n"
-  out += "const pitch_count = " + str(pitches) + ";\n"
+  out += "const pitch_count = {\n"
+  rows = []
+  for year in sorted(pitches.keys()):
+    rows.append('  "' + str(year) + '": ' + str(pitches[year]))
+  out += ",\n".join(rows)
+  out += "\n};\n"
   out += "</script>"
   print(out)
-  return out
+  return out, sum(pitches.values())
 
 def format_locations(cma_posts, **params):
   # Create a location database.
@@ -703,7 +714,8 @@ def main():
   params['elevation_data'] = gather_elevation_data(cma_posts, **params)
 
   # pitch_count is available for reporting.
-  params['pitch_count'] = gather_pitch_count(cma_posts, **params)
+  params['pitch_count'], params['pitch_count_total'] = gather_pitch_count(
+      cma_posts, **params)
 
 
   # locations_code is JSON formatted data for display of locations on a map.

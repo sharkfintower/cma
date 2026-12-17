@@ -9,6 +9,35 @@ category:
   - climbing
 location:
   - City of Rocks
+routes:
+  - DaBoyz|YDS|5.7
+  - Wind Dance|YDS|5.7
+  - Strawberry Fields|YDS|5.9
+  - Wheat Thin|YDS|5.7
+  - Rye Crisp|YDS|5.8
+  - Crystalline Undulations|YDS|5.7,5.8
+  - Befuddling|YDS|5.8+
+  - Sinocranium|YDS|5.4,5.4,5.4,5.8,5.0
+  - Felspfeiler|YDS|5.8-
+  - Theater of Shadows|YDS|5.7,5.6,5.6,5.5
+  - Columbian Crack|YDS|5.8
+  - Norma's Book|YDS|5.6
+  - Batwings|YDS|5.8+
+  - Behold|YDS|5.7,5.8
+  - Delay of Game|YDS|5.8
+  - Giggles|YDS|5.9
+  - Surprise|YDS|5.7
+  - Tourist Season|YDS|5.7
+  - Last of the Lost|YDS|5.9
+  - Aurora Pitch One|YDS|5.9
+  - Chimera|YDS|5.10a
+  - Skyline|YDS|5.8
+  - Velveeta|YDS|5.8
+  - Swiss Cheese|YDS|5.7 R
+  - Mystery Achievement|YDS|5.7
+  - Twist and Crawl|YDS|5.8
+  - Intruding Dike|YDS|5.7
+  - Bloody Fingers|YDS|5.10a
 ---
 
 

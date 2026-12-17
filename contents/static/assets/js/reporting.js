@@ -272,6 +272,15 @@ $(function(){
             }]
         },
         options: {
+            tooltips: {
+                callbacks: {
+                    label: function(tooltipItem) {
+                        var meters = Math.round(tooltipItem.yLabel);
+                        var feet = Math.round(meters * 3.28084);
+                        return meters + " meters (" + feet + " feet)";
+                    }
+                }
+            },
             scales: {
                 yAxes: [{
                     ticks: {
@@ -283,5 +292,39 @@ $(function(){
     });
   }
 
-    DrawElevationChart("elevationChart", elevation_data);
+  function DrawPitchCountChart(uiElement, pitch_count) {
+    let labels = [];
+    let data = [];
+    for (var year in pitch_count) {
+      labels.push(year);
+      data.push(pitch_count[year]);
+    }
+    var ctx = document.getElementById(uiElement).getContext('2d');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: labels,
+        datasets: [{
+          label: 'Technical pitches',
+          backgroundColor: "rgba(54, 162, 235, 0.25)",
+          borderColor: "rgba(54, 162, 235, 1)",
+          data: data,
+          borderWidth: 1
+        }]
+      },
+      options: {
+        scales: {
+          yAxes: [{
+            ticks: {
+              beginAtZero: true,
+              stepSize: 1
+            }
+          }]
+        }
+      }
+    });
+  }
+
+  DrawElevationChart("elevationChart", elevation_data);
+  DrawPitchCountChart("pitchChart", pitch_count);
 });

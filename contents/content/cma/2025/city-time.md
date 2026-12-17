@@ -10,6 +10,32 @@ category:
 location:
   - City of Rocks
   - Castle Rocks
+routes:
+  - Strawberry Fields|YDS|5.9
+  - Whim-Z|YDS|5.7
+  - Petrodactyl|YDS|5.7
+  - Oh My Gosh|YDS|5.7,5.8
+  - Holy Moly|YDS|5.9
+  - Eggstra Special|YDS|5.8
+  - Bacon Slab|YDS|5.8
+  - Scrambled|YDS|5.7
+  - Stage Left|YDS|5.9
+  - True Spirit|YDS|5.7
+  - Tourist Season|YDS|5.7
+  - End Game|YDS|5.8
+  - Last of the Lost|YDS|5.9
+  - Chimney to the Sky|YDS|5.9
+  - Time After Time|YDS|5.4
+  - Aurora|YDS|5.9
+  - Chimera|YDS|5.10a
+  - Zinger|YDS|5.8,5.8,5.7
+  - Gargoyle Gardens|YDS|5.7
+  - No is Hard to Say|YDS|5.8
+  - Dark Rock, Good Rock|YDS|5.8
+  - Jug-a-Lug|YDS|5.10a
+  - Muffin Top|YDS|5.8
+  - Built for Comfort|YDS|5.9
+  - Love Handles|YDS|5.8
 ---
 
 Time for a long climbing vacation...
