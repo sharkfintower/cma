@@ -10,6 +10,9 @@ location:
   - Mortal Earth
 elevation:
   - 200
+routes:
+  - Fire and Rain|YDS|5.7,5.8
+  - Space Cowboy|YDS|5.7,5.9
 ----
 
 {% image /cmaimages/2026/5_IMG_1321.jpg %}

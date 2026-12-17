@@ -14,6 +14,10 @@ elevation:
   - 1370
 guests:
   - Kevin
+routes:
+  - Heart of Gold|YDS|5.7
+  - Hold the Line|YDS|5.8
+  - The Joker|YDS|5.9
 ----
 
 ## Day One - The Fins

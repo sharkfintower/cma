@@ -16,6 +16,10 @@ elevation:
   - 500
   - 730
   - 500
+routes:
+  - Railroad Tracks|YDS|5.4,5.8,5.7,5.8,5.0
+  - Steeple Peak North Ridge|YDS|5.8,5.8,5.7,5.6,5.9
+  - Minor Dihedral|YDS|5.9,5.8,5.8,5.9,5.8,5.7,5.0
 ----
 
 ## Day One, August 7

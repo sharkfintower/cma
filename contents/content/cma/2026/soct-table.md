@@ -12,6 +12,8 @@ location:
   - Grand Wall
 elevation:
   - 1000
+routes:
+  - Thimbleberry|YDS|5.6,5.6
 ----
 
 ## A hike on Table Mountain

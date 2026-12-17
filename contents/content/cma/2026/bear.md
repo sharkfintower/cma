@@ -10,6 +10,8 @@ guests:
   - Arjun
 elevation:
   - 1500
+routes:
+  - North Arete|YDS|5.2,5.7,5.7,5.4,4th,5.0,5.8,4th,5.8,5.0,5.0,3rd,5.9+,5.0,5.6
 ----
 
 

@@ -14,6 +14,22 @@ guests:
   - Alyssa
 elevation:
   - 1000
+routes:
+  - Rhododendron|YDS|5.6
+  - Clover|YDS|5.7+
+  - Jackie|YDS|5.5
+  - Frog's Head|YDS|5.6
+  - Bunny|YDS|5.5
+  - Andrew|YDS|5.4,5.0,5.7
+  - High Exposure|YDS|5.4,5.6
+  - CCK|YDS|5.5,5.5,5.8
+  - Madam Gruennebalm's Wulst|YDS|5.5,5.6
+  - Something Interesting|YDS|5.7+
+  - Higher Stannard|YDS|5.9-
+  - The Arrow|YDS|5.8
+  - The Ceiling|YDS|5.5,5.6
+  - Oscar and Charlie|YDS|5.7
+  - Red Cabbage|YDS|5.9
 ----
 
 We arrived at Frank's place in the Catskills and immediately received a

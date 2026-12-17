@@ -8,6 +8,12 @@ guests:
   - Robert
 location:
   - Hyalite Amphitheater
+routes:
+  - Mummy II|WI|3+
+  - Scepter|WI|5-
+  - Frigid Aire|WI|4
+  - The Matrix|WI|4-
+  - Feeding the Cat|WI|3+
 ---
 
 Robert suggested another day of ice cragging -- sure!

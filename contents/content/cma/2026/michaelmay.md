@@ -11,6 +11,14 @@ location:
   - Teewinot Mountain
 elevation:
   - 1000
+routes:
+  - Sinocranium|YDS|5.2, 5.2, 5.4, 5.6, 5.8, 5.0
+  - Theater of Shadows|YDS|5.7, 5.6, 5.6, 5.6
+  - Wheat Thin|YDS|5.7
+  - Columbian Crack|YDS|5.7
+  - Strawberry Fields|YDS|5.9
+  - Skyline|YDS|5.8
+  - Batwings|YDS|5.8+
 ----
 
 *Words to come...I wish I wrote more before...a fantastic trip*

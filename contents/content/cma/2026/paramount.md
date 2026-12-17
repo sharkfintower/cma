@@ -10,6 +10,11 @@ location:
   - Paramount
 elevation:
   - 200
+routes:
+  - Stratosphere|YDS|5.5, 5.8
+  - Aerial Boundaries|YDS|5.9
+  - Aerial Fantasy|YDS|5.9+
+  - Slow and Easy|YDS|5.7
 ----
 
 Sam and I headed to Paramount for my first time there.

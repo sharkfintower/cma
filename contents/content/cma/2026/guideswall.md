@@ -10,6 +10,8 @@ guests:
   - Sam R
 elevation:
   - 600
+routes:
+  - Guide's Wall|YDS|5.7, 5.7,5.0,5.8,5.7,5.8+
 ----
 
 Sam and I drove to the Tetons to get a day climb of the Guide's Wall (5.8).

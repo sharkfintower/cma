@@ -12,6 +12,18 @@ guests:
   - Sue
   - Dotti
   - Alyssa
+routes:
+  - Valhalla|YDS|5.8,5.8,5.8
+  - Minotaur|YDS|5.10b
+  - Grizzly Cow, aka Bovinus Horribilus|YDS|5.10a
+  - Piece of Cake|YDS|5.7+
+  - It Takes Two|YDS|5.8
+  - Hot, Sticky Bun|YDS|5.10a
+  - One for Matt|YDS|5.9+
+  - Genevive|YDS|5.7
+  - Rollercoaster|YDS|5.8
+  - Private Idaho|YDS|5.9
+  - Coffee and Cornflakes|YDS|5.10a
 ----
 
 

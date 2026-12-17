@@ -8,6 +8,9 @@ guests:
   - Robert
 location:
   - Pine Creek
+routes:
+  - Green Gully|WI|4
+  - Blue Gully|WI|3
 ---
 
 Robert and I hiked up Pine Creek in the Absoroka Mountains to reach

@@ -10,6 +10,11 @@ location:
   - Mortal Earth
 elevation:
   - 200
+routes:
+  - The Art of Letting Go|YDS|5.7,5.9
+  - Hang On Loosely But Don't Let Go|YDS|5.10-
+  - Creep|YDS|5.9
+  - Sledge Hammer|YDS|5.7,5.9
 ----
 
 We did some great climbs at the very vertical Stone Temple crag.
