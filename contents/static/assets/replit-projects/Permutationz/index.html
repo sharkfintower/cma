@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Permutationz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Permutationz</h1>
+    <section>
+      <h2>Permutations</h2>
+      <label for="permutationInput">Characters (up to 8)</label>
+      <input id="permutationInput" value="abcd" maxlength="8">
+      <button id="permutationButton" type="button">Generate</button>
+      <p id="permutationSummary" aria-live="polite"></p>
+      <pre id="permutationOutput"></pre>
+    </section>
+    <section>
+      <h2>Longest common subsequence</h2>
+      <label for="stringOne">First string (up to 100 characters)</label>
+      <input id="stringOne" value="dynamic programming" maxlength="100">
+      <label for="stringTwo">Second string (up to 100 characters)</label>
+      <input id="stringTwo" value="programming dynamic" maxlength="100">
+      <button id="lcsButton" type="button">Find shared subsequence length</button>
+      <p id="lcsOutput" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
